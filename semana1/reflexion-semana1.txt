@@ -1,0 +1,10 @@
+Reflexion Semana 1 
+ 
+El uso responsable de la informacion en internet, la participacion ciudadana 
+y la organizacion del trabajo tecnico con Git estan relacionados porque 
+los tres exigen disciplina, orden y responsabilidad. 
+Cuando una persona verifica la informacion antes de compartirla, actua 
+como un ciudadano digital consciente. Esa misma actitud se traslada 
+al trabajo tecnico: asi como no se publica una noticia sin confirmarla, 
+tampoco se suben cambios a un repositorio sin revisarlos. 
+Git permite colaborar con transparencia y corregir errores sin perder el trabajo. 
